@@ -1,0 +1,13 @@
+**
+!LICENSE
+!server.py
+!public/
+!public/*.html
+!public/*.css
+!public/*.js
+!public/*.svg
+!public/*.txt
+!public/sample.json
+!public/covers/
+!public/covers/*.webp
+!public/covers/*.jpg

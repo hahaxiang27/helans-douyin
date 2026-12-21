@@ -1,0 +1,17 @@
+.env*
+wrangler.jsonc
+.wrangler/
+node_modules/
+.DS_Store
+__pycache__/
+
+.research/
+*.log
+*.zip
+*.pem
+*.key
+*.csv
+agent/
+scripts/
+playwright-report/
+test-results/

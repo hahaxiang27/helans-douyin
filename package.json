@@ -1,0 +1,14 @@
+{
+  "name": "helans-douyin",
+  "version": "2.3.0",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "scripts": {
+    "start": "python3 -u server.py",
+    "test": "python3 -B tests/proxy.py && node tests/worker.mjs && python3 -B tests/run.py catalog flows import",
+    "preview:shots": "python3 -B tests/run.py preview"
+  }
+}

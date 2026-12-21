@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:${HELANS_PORT:-8786}:${HELANS_PORT:-8786}"
+    environment:
+      PORT: "${HELANS_PORT:-8786}"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
