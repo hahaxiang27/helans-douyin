@@ -2,7 +2,7 @@
 
 从同行案例中找创意，把刷到的抖音视频存进收藏，再结合自己的产品、客群和目标生成改编指令。
 
-[快速部署](#快速部署) · [手机预览](docs/mobile.png) · [接口与费用](#接口与费用) · [作者主页](https://www.helansgetai.com/)
+**[在线预览 ↗](https://www.helansgetai.com/drama)** · [快速部署](#快速部署) · [手机预览](docs/mobile.png) · [接口与费用](#接口与费用) · [作者主页](https://www.helansgetai.com/)
 
 ![桌面版的行业筛选、带货形式和视频卡片](docs/desktop.png)
 
